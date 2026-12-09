@@ -5,14 +5,14 @@
 class Sandbar < Formula
   desc "Headless + TUI manager for Claude Code development VMs (Lima)"
   homepage "https://github.com/lullabot/sandbar"
-  version "0.21.0"
+  version "0.21.1"
 
   depends_on "lima"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.0/sandbar_0.21.0_darwin_amd64.tar.gz"
-      sha256 "a7d4e4dadb848c26f5428f1bc3b6965fe2f3c58ad28379beaff12069ddbe2617"
+      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.1/sandbar_0.21.1_darwin_amd64.tar.gz"
+      sha256 "fa45a13824185a9e2cd96e5608d12a39325eb5bfc12bc7adfcba298987b28f1e"
 
       define_method(:install) do
         bin.install "sandbar"
@@ -20,8 +20,8 @@ class Sandbar < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.0/sandbar_0.21.0_darwin_arm64.tar.gz"
-      sha256 "19ad0566aecdcc01dd2af6618a06a42aada572c68408686c144ba00b3eaad107"
+      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.1/sandbar_0.21.1_darwin_arm64.tar.gz"
+      sha256 "5bfc48b5000e76c331a630cf9c3a8708703800301772a94f1a3c012b05887e54"
 
       define_method(:install) do
         bin.install "sandbar"
@@ -32,16 +32,16 @@ class Sandbar < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.0/sandbar_0.21.0_linux_amd64.tar.gz"
-      sha256 "a76d2ba7254f59937f2f45f88737bb61ff1c0ee582985a150db6f78e116df91f"
+      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.1/sandbar_0.21.1_linux_amd64.tar.gz"
+      sha256 "874f0c8fd00e80eebab55a25997fdd1c1a3fb8dbb3b5e0ce047cf0238a2dcebd"
       define_method(:install) do
         bin.install "sandbar"
         bin.install_symlink "sandbar" => "sand"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.0/sandbar_0.21.0_linux_arm64.tar.gz"
-      sha256 "1d51dd3e63ac8940ae5bce6d5522585cadf9bec0dc4e690792f18ef68ee5fc04"
+      url "https://github.com/Lullabot/sandbar/releases/download/v0.21.1/sandbar_0.21.1_linux_arm64.tar.gz"
+      sha256 "c80e9a133b711de0084389f1990fd60fadf0b96a5e036cf184f2fc9c80f6e7d8"
       define_method(:install) do
         bin.install "sandbar"
         bin.install_symlink "sandbar" => "sand"
